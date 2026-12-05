@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pricing Cards Section</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Decorative background shapes -->
+  <div class="deco" aria-hidden="true">
+    <span class="blob blob--1"></span>
+    <span class="blob blob--2"></span>
+    <span class="ring ring--1"></span>
+    <span class="ring ring--2"></span>
+  </div>
+
+  <main class="pricing" aria-labelledby="pricing-title">
+    <header class="pricing__head">
+      <h1 id="pricing-title">Choose plans</h1>
+      <p>7 days free trial. No credit card required.</p>
+    </header>
+
+    <div class="toggle">
+      <span data-label="monthly" class="active">Bill Monthly</span>
+      <button class="switch" id="billing" role="switch" aria-checked="false" aria-label="Bill annually"></button>
+      <span data-label="yearly">Bill Annually <span class="save-badge">Save 20%</span></span>
+    </div>
+
+    <div class="grid" id="grid" aria-live="polite"></div>
+  </main>
+
+  <div class="toast" id="toast" role="status"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
